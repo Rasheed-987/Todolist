@@ -24,8 +24,8 @@ router.get('/auth/google/callback', passport.authenticate('google', { session: f
   res.send("<h1>successful</h1>");
 });
 router.post('/todolist',Todolist)
-// router.post('/todolistupdate/:id',update)
-router.post('/deleteSpecifictodo/:id',deleteSpecificTodo)
+
+router.post('/deleteSpecificTodo/:id',deleteSpecificTodo)
 router.post('/deletetodo/:id',deleteTodo)
 router.post('/updatetodo',updatetodo)
 
